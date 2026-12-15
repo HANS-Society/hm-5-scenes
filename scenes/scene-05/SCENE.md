@@ -12,17 +12,17 @@ Use flat hand animation in a vertical 9:16 frame, with warm white phones on ink 
 
 Match the right edge of Jo’s preview to the left edge of a new task card. Travel across to a hand with a dotted cuff. Hold on the dots long enough to register the change of member. Sam opens “Test” with a tap. A small chat bubble beside the card pulses once as his agent brings up a fresh preview.
 
-**39.00–42.00 seconds · Set the width**
+**39.00–42.00 seconds · Narrow the preview**
 
-Close in on a wide preview showing a circle, a triangle, a square and the yellow four-point star in one row. Show Jo’s portrait width with a faint outline behind it. Sam pinches in and the agent draws the sides closer together, just inside that outline. Keep the badges the same size. Stop with room for three across. The fourth badge teeters on the right edge, its ring still dark.
+Close in on a wide preview showing a circle, a triangle, a square and the yellow four-point star in one row. Show Jo’s portrait width with a faint outline behind it. Sam pinches in and the agent draws the sides closer together. As Sam lifts his fingers, leave a sliver of white between the star’s dark ring and the right edge.
 
 **42.00–44.00 seconds · Repeat the count**
 
-Hold square to the screen. Sam taps the circle at 42.00 and the triangle at 43.00. On each contact light the matching ring and leave it lit. Keep his fingertip low enough that we can see the star poised at the rim. On the third beat, at 44.00, he taps the square and its ring lights.
+Hold square to the screen. Sam taps the circle at 42.00. As his finger moves to the triangle, the agent slides the sides just inside that outline. Keep the badges the same size. Stop with room for three across as Sam taps the triangle at 43.00. Only now does the star reach the right rim. Balance the star there for one beat, from 43.00 to 44.00. Keep Sam’s fingertip low so the star stays in view. On the third beat, at 44.00, he taps the square. Light each ring on contact and leave it lit.
 
 **44.00–45.00 seconds · Find the fourth**
 
-The star tips inward. Follow it down and left to the first position beneath the circle. Let the badge settle just ahead of Sam’s descending finger. Its ring stays dark until his fingertip lands at 45.00. Only then light the fourth ring.
+As the square lights, the star tips inward. Follow it down and left to the first position beneath the circle. Let the badge settle just ahead of Sam’s descending finger. Its ring stays dark until his fingertip lands at 45.00. Only then light the fourth ring.
 
 **45.00–47.00 seconds · Hold the result**
 
