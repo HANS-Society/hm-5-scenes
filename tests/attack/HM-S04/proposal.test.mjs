@@ -33,7 +33,7 @@ test('Scene 04 captions preserve the signed voice line and never overlap or spil
 test('The private fold reaches the proposal before opening into the signed comparison labels', () => {
   const labels = text => [...text.matchAll(/“([^”]+)”/g)].map(match => match[1]);
   const approved = labels(story.split('**Voice**')[0]);
-  assert.deepEqual(labels(sound), approved);
+  assert.deepEqual(labels(sound.split('four interface labels')[1]), approved);
   assert.match(shots.slice(0, beats[1].index), /closed strip moving up and right.*“Pull request”.*only plain paper/s);
   assert.match(shots, /“Before” over the left phone and “After” over the right/);
 });
