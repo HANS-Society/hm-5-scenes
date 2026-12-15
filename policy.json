@@ -189,6 +189,16 @@
     },
     "HM-V1": {
       "kind": "verify"
+    },
+    "HM-F1": {
+      "kind": "fix",
+      "target": "HM-S05",
+      "finding": "HM-A05-1",
+      "paths": [
+        "scenes/scene-05/**"
+      ],
+      "packages": [],
+      "attackTests": {}
     }
   }
 }
